@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Work Samples — Vaidehi Thorat</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --black: #111111;
+  --charcoal: #1c1c1c;
+  --gold: #c9a84c;
+  --gold-light: #e8c97a;
+  --cream: #faf8f3;
+  --white: #ffffff;
+  --gray: #6b7280;
+  --border: #e5e0d8;
+  --text: #1a1a1a;
+  --muted: #9ca3af;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: #f0ede8;
+  color: var(--text);
+  padding: 40px 20px 80px;
+}
+
+/* ── PAGE HEADER ── */
+.page-header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+.page-header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem; color: var(--black);
+  margin-bottom: 8px;
+}
+.page-header p { font-size: 0.88rem; color: var(--gray); }
+
+/* ── DOC WRAPPER ── */
+.doc-wrapper {
+  max-width: 860px; margin: 0 auto 60px;
+  background: var(--white);
+  border-radius: 16px;
+  box-shadow: 0 4px 32px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+/* ── DOC HEADER BAND ── */
+.doc-band {
+  background: var(--black);
+  padding: 28px 40px;
+  display: flex; justify-content: space-between; align-items: flex-start;
+}
+.doc-band-left h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.3rem; color: var(--white);
+  margin-bottom: 4px;
+}
+.doc-band-left p {
+  font-size: 0.75rem; color: rgba(255,255,255,0.5);
+  text-transform: uppercase; letter-spacing: 0.1em;
+}
+.doc-badge {
+  background: var(--gold);
+  color: var(--black); padding: 5px 14px;
+  border-radius: 100px; font-size: 0.72rem;
+  font-weight: 700; text-transform: uppercase;
+  letter-spacing: 0.08em; white-space: nowrap;
+  margin-top: 4px;
+}
+
+/* ── DOC META ROW ── */
+.doc-meta {
+  background: #f9f9f7;
+  border-bottom: 1px solid var(--border);
+  padding: 14px 40px;
+  display: flex; gap: 32px; flex-wrap: wrap;
+}
+.meta-item { display: flex; flex-direction: column; gap: 2px; }
+.meta-label {
+  font-size: 0.65rem; text-transform: uppercase;
+  letter-spacing: 0.1em; color: var(--muted); font-weight: 600;
+}
+.meta-value { font-size: 0.82rem; color: var(--text); font-weight: 500; }
+
+/* ── DOC BODY ── */
+.doc-body { padding: 36px 40px 40px; }
+
+/* ── SECTION ── */
+.doc-section { margin-bottom: 32px; }
+.doc-section:last-child { margin-bottom: 0; }
+.section-title {
+  font-size: 0.68rem; text-transform: uppercase;
+  letter-spacing: 0.12em; font-weight: 700;
+  color: var(--gold); margin-bottom: 12px;
+  padding-bottom: 6px;
+  border-bottom: 1.5px solid #f0ede8;
+  display: flex; align-items: center; gap: 8px;
+}
+.section-title::before {
+  content: ''; width: 3px; height: 12px;
+  background: var(--gold); border-radius: 2px;
+}
+
+/* ── TABLE ── */
+.doc-table {
+  width: 100%; border-collapse: collapse;
+  font-size: 0.83rem; margin-bottom: 8px;
+}
+.doc-table th {
+  background: #f5f3ef; text-align: left;
+  padding: 9px 14px; font-size: 0.7rem;
+  text-transform: uppercase; letter-spacing: 0.08em;
+  color: var(--gray); font-weight: 600;
+  border-bottom: 1.5px solid var(--border);
+}
+.doc-table td {
+  padding: 10px 14px; border-bottom: 1px solid #f0ede8;
+  color: var(--text); vertical-align: top; line-height: 1.5;
+}
+.doc-table tr:last-child td { border-bottom: none; }
+.doc-table tr:hover td { background: #faf9f7; }
+
+/* ── STEP LIST ── */
+.step-list { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.step-item {
+  display: flex; gap: 14px; align-items: flex-start;
+  padding: 12px 14px; border-radius: 8px;
+  background: #faf9f7; border: 1px solid #f0ede8;
+}
+.step-num {
+  width: 24px; height: 24px; border-radius: 50%;
+  background: var(--black); color: var(--gold);
+  font-size: 0.72rem; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0; margin-top: 1px;
+}
+.step-content strong {
+  display: block; font-size: 0.85rem; color: var(--black);
+  margin-bottom: 3px;
+}
+.step-content span { font-size: 0.8rem; color: var(--gray); line-height: 1.5; }
+
+/* ── INFO GRID ── */
+.info-grid {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.info-card {
+  background: #faf9f7; border: 1px solid var(--border);
+  border-radius: 8px; padding: 14px 16px;
+}
+.info-card-label {
+  font-size: 0.67rem; text-transform: uppercase;
+  letter-spacing: 0.08em; color: var(--muted); font-weight: 600;
+  margin-bottom: 4px;
+}
+.info-card-value { font-size: 0.85rem; color: var(--text); font-weight: 500; line-height: 1.5; }
+
+/* ── TIMELINE ── */
+.timeline { display: flex; flex-direction: column; gap: 0; }
+.timeline-item {
+  display: flex; gap: 16px;
+  position: relative;
+}
+.timeline-item:not(:last-child)::before {
+  content: '';
+  position: absolute; left: 15px; top: 32px; bottom: -8px;
+  width: 1px; background: var(--border); z-index: 0;
+}
+.timeline-dot {
+  width: 30px; height: 30px; border-radius: 50%;
+  background: var(--black); border: 2px solid var(--gold);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.72rem; color: var(--gold); font-weight: 700;
+  flex-shrink: 0; z-index: 1;
+}
+.timeline-body {
+  padding-bottom: 20px; flex: 1;
+}
+.timeline-time {
+  font-size: 0.7rem; font-weight: 700; color: var(--gold);
+  text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 3px;
+}
+.timeline-title { font-size: 0.88rem; font-weight: 600; color: var(--black); margin-bottom: 4px; }
+.timeline-detail { font-size: 0.78rem; color: var(--gray); line-height: 1.6; }
+
+/* ── TAG ROW ── */
+.tag-row { display: flex; flex-wrap: wrap; gap: 7px; }
+.tag {
+  background: #f5f3ef; border: 1px solid var(--border);
+  border-radius: 5px; padding: 4px 10px;
+  font-size: 0.74rem; color: var(--text); font-weight: 500;
+}
+.tag.green { background: #f0fdf4; border-color: #bbf7d0; color: #15803d; }
+.tag.amber { background: #fffbeb; border-color: #fde68a; color: #b45309; }
+.tag.red { background: #fef2f2; border-color: #fecaca; color: #b91c1c; }
+
+/* ── CHECKBOX LIST ── */
+.check-list { display: flex; flex-direction: column; gap: 8px; }
+.check-item {
+  display: flex; align-items: flex-start; gap: 10px;
+  font-size: 0.83rem; color: var(--text); line-height: 1.5;
+}
+.check-box {
+  width: 16px; height: 16px; border-radius: 3px;
+  border: 1.5px solid var(--border); flex-shrink: 0;
+  margin-top: 2px; display: flex; align-items: center; justify-content: center;
+}
+.check-box.done { background: var(--black); border-color: var(--black); color: var(--gold); font-size: 0.6rem; }
+
+/* ── CALLOUT ── */
+.callout {
+  background: #fffbeb; border: 1.5px solid #fde68a;
+  border-radius: 8px; padding: 12px 16px;
+  font-size: 0.82rem; color: #92400e; line-height: 1.6;
+  margin-bottom: 12px; display: flex; gap: 10px;
+}
+
+/* ── ACTION ITEM ── */
+.action-item {
+  display: flex; gap: 12px; align-items: flex-start;
+  padding: 10px 14px; border-radius: 8px;
+  border: 1px solid var(--border); margin-bottom: 8px;
+  background: var(--white);
+}
+.action-item:last-child { margin-bottom: 0; }
+.action-owner {
+  background: var(--black); color: var(--gold);
+  border-radius: 6px; padding: 3px 8px;
+  font-size: 0.68rem; font-weight: 700; white-space: nowrap;
+  flex-shrink: 0; height: fit-content; margin-top: 1px;
+}
+.action-text strong { font-size: 0.84rem; display: block; margin-bottom: 2px; }
+.action-text span { font-size: 0.76rem; color: var(--gray); }
+
+/* ── DIVIDER ── */
+.divider { height: 1px; background: var(--border); margin: 24px 0; }
+
+/* ── FOOTER BAR ── */
+.doc-footer {
+  background: #f9f9f7; border-top: 1px solid var(--border);
+  padding: 12px 40px;
+  display: flex; justify-content: space-between; align-items: center;
+}
+.doc-footer span { font-size: 0.72rem; color: var(--muted); }
+.doc-footer .stamp {
+  font-size: 0.68rem; color: var(--gold); font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.08em;
+}
+
+/* ── NAV TABS ── */
+.nav-tabs {
+  display: flex; gap: 8px; justify-content: center;
+  margin-bottom: 40px; flex-wrap: wrap;
+}
+.nav-tab {
+  padding: 8px 20px; border-radius: 100px;
+  background: var(--white); border: 1.5px solid var(--border);
+  font-size: 0.8rem; font-weight: 500; cursor: pointer;
+  color: var(--gray); transition: all 0.2s; text-decoration: none;
+}
+.nav-tab:hover, .nav-tab.active {
+  background: var(--black); color: var(--gold);
+  border-color: var(--black);
+}
+</style>
+</head>
+<body>
+
+<div class="page-header">
+  <h1>Work Samples</h1>
+  <p>Sample documents created by Vaidehi Thorat · All company details anonymised</p>
+</div>
+
+<div class="nav-tabs">
+  <a class="nav-tab active" href="#sop">📋 SOP</a>
+  <a class="nav-tab" href="#itinerary">✈️ Travel Itinerary</a>
+  <a class="nav-tab" href="#briefing">📄 Executive Briefing</a>
+  <a class="nav-tab" href="#mom">🗒️ Minutes of Meeting</a>
+</div>
+
+<!-- ══════════════════════════════════════════
+     DOC 1 — SOP
+══════════════════════════════════════════ -->
+<div class="doc-wrapper" id="sop">
+  <div class="doc-band">
+    <div class="doc-band-left">
+      <h2>Travel Booking & Reimbursement SOP</h2>
+      <p>Standard Operating Procedure · Operations</p>
+    </div>
+    <div>
+      <div class="doc-badge">SOP · v2.1</div>
+    </div>
+  </div>
+
+  <div class="doc-meta">
+    <div class="meta-item"><span class="meta-label">Document Owner</span><span class="meta-value">Office Manager / EA</span></div>
+    <div class="meta-item"><span class="meta-label">Applies To</span><span class="meta-value">All Employees</span></div>
+    <div class="meta-item"><span class="meta-label">Last Updated</span><span class="meta-value">May 2025</span></div>
+    <div class="meta-item"><span class="meta-label">Review Cycle</span><span class="meta-value">Quarterly</span></div>
+    <div class="meta-item"><span class="meta-label">Status</span><span class="meta-value"><span class="tag green">Active</span></span></div>
+  </div>
+
+  <div class="doc-body">
+
+    <div class="doc-section">
+      <div class="section-title">Purpose</div>
+      <p style="font-size:0.85rem;line-height:1.7;color:#374151;">This SOP defines the end-to-end process for requesting, booking, and claiming reimbursement for official business travel. It ensures cost control, compliance, and a smooth experience for all employees and the Travel Desk.</p>
+    </div>
+
+    <div class="doc-section">
+      <div class="section-title">Scope & Applicability</div>
+      <div class="info-grid">
+        <div class="info-card"><div class="info-card-label">Covers</div><div class="info-card-value">Domestic & International travel, hotel bookings, local conveyance</div></div>
+        <div class="info-card"><div class="info-card-label">Excludes</div><div class="info-card-value">Personal travel, commute between home and office</div></div>
+        <div class="info-card"><div class="info-card-label">Approval Required</div><div class="info-card-value">Reporting Manager + Functional Head (written)</div></div>
+        <div class="info-card"><div class="info-card-label">Lead Time</div><div class="info-card-value">Minimum 5–7 business days before travel date</div></div>
+      </div>
+    </div>
+
+    <div class="doc-section">
+      <div class="section-title">Step-by-Step Process</div>
+      <ul class="step-list">
+        <li class="step-item">
+          <div class="step-num">1</div>
+          <div class="step-content">
+            <strong>Submit Travel Request</strong>
+            <span>Employee emails traveldesk@company.com using the standard format (number of travellers, route, dates, accommodation requirement). Must include Reporting Manager approval screenshot.</span>
+          </div>
+        </li>
+        <li class="step-item">
+          <div class="step-num">2</div>
+          <div class="step-content">
+            <strong>Travel Desk Reviews & Books</strong>
+            <span>Travel Desk confirms eligibility as per the Travel Policy matrix (designation, tier city, mode of transport). Bookings made within 24 hours of receiving complete request.</span>
+          </div>
+        </li>
+        <li class="step-item">
+          <div class="step-num">3</div>
+          <div class="step-content">
+            <strong>Advance Disbursement (if applicable)</strong>
+            <span>Travel Desk grants a daily advance of ₹2,000 per person for meals and conveyance. Finance processes payment within 1 business day of approval.</span>
+          </div>
+        </li>
+        <li class="step-item">
+          <div class="step-num">4</div>
+          <div class="step-content">
+            <strong>Travel & Expense Tracking</strong>
+            <span>Employee retains all original bills/invoices during travel. Digital copies uploaded to DICE portal in real time where possible.</span>
+          </div>
+        </li>
+        <li class="step-item">
+          <div class="step-num">5</div>
+          <div class="step-content">
+            <strong>Submit Reimbursement Claim</strong>
+            <span>All claims submitted on DICE portal within 10 business days of return. Claims older than 60 days will not be processed. Previous financial year claims not accepted in current year.</span>
+          </div>
+        </li>
+        <li class="step-item">
+          <div class="step-num">6</div>
+          <div class="step-content">
+            <strong>Settlement</strong>
+            <span>Approved claims released between 25th–30th of the month. Any unutilised advance must be refunded within 5 business days of return.</span>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <div class="doc-section">
+      <div class="section-title">Non-Reimbursable Expenses</div>
+      <div class="tag-row">
+        <span class="tag red">Alcohol / Tobacco</span>
+        <span class="tag red">Personal shopping</span>
+        <span class="tag red">Unauthorised upgrades</span>
+        <span class="tag red">Missed flight rebooking</span>
+        <span class="tag red">Minibar / Pay TV</span>
+        <span class="tag red">Fines or penalties</span>
+        <span class="tag red">Spa / recreational charges</span>
+        <span class="tag red">Loss of personal property</span>
+      </div>
+    </div>
+
+    <div class="doc-section">
+      <div class="section-title">Key Contacts</div>
+      <table class="doc-table">
+        <thead><tr><th>Role</th><th>Contact</th><th>For</th></tr></thead>
+        <tbody>
+          <tr><td>Travel Desk</td><td>traveldesk@company.com</td><td>All bookings & advance requests</td></tr>
+          <tr><td>Finance</td><td>finance@company.com</td><td>Reimbursement queries, advance refund</td></tr>
+          <tr><td>HR / Admin</td><td>hr@company.com</td><td>Policy exceptions, escalations</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+  <div class="doc-footer">
+    <span>Document: SOP-OPS-007 · Version 2.1</span>
+    <span class="stamp">Prepared by Vaidehi Thorat · EA & Office Manager</span>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════
+     DOC 2 — TRAVEL ITINERARY
+══════════════════════════════════════════ -->
+<div class="doc-wrapper" id="itinerary">
+  <div class="doc-band">
+    <div class="doc-band-left">
+      <h2>Executive Travel Itinerary</h2>
+      <p>Business Trip · Singapore · Auto-generated via Make + TripIt</p>
+    </div>
+    <div>
+      <div class="doc-badge">Jun 12–14, 2025</div>
+    </div>
+  </div>
+
+  <div class="doc-meta">
+    <div class="meta-item"><span class="meta-label">Traveller</span><span class="meta-value">Arjun Mehta, Co-Founder</span></div>
+    <div class="meta-item"><span class="meta-label">Destination</span><span class="meta-value">Singapore (SIN)</span></div>
+    <div class="meta-item"><span class="meta-label">Purpose</span><span class="meta-value">Investor Meeting + Partner Summit</span></div>
+    <div class="meta-item"><span class="meta-label">Prepared by</span><span class="meta-value">Vaidehi T. (EA)</span></div>
+    <div class="meta-item"><span class="meta-label">Emergency</span><span class="meta-value">+91 86056 31300</span></div>
+  </div>
+
+  <div class="doc-body">
+
+    <div class="callout">
+      ⚡ <strong>Quick Info:</strong> Visa on Arrival valid for Indians up to 30 days · Currency: SGD (1 SGD ≈ ₹62) · Local SIM: Buy at Changi Airport T3 arrivals · Grab app recommended for local transport
+    </div>
+
+    <div class="doc-section">
+      <div class="section-title">Day 1 — Thursday, June 12</div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot">✈</div>
+          <div class="timeline-body">
+            <div class="timeline-time">04:30 AM — Departure</div>
+            <div class="timeline-title">Flight: IndiGo 6E 81 · Mumbai (BOM) → Singapore (SIN)</div>
+            <div class="timeline-detail">PNR: 6E-XXXXXX · Seat: 14A (Window) · Check-in closes 04:00 AM · Terminal 2, Mumbai<br>Flight duration: 5h 40m · Meal: Included</div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot">🛬</div>
+          <div class="timeline-body">
+            <div class="timeline-time">12:10 PM — Arrival (SGT)</div>
+            <div class="timeline-title">Changi Airport, Singapore · Terminal 3</div>
+            <div class="timeline-detail">Visa on Arrival counter — Lane 4 · Collect baggage, then Grab to hotel (approx SGD 28, 25 mins)</div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot">🏨</div>
+          <div class="timeline-body">
+            <div class="timeline-time">02:00 PM — Check-in</div>
+            <div class="timeline-title">Marriott Tang Plaza · 320 Orchard Road, Singapore 238865</div>
+            <div class="timeline-detail">Confirmation: MRRTT-2025-XXXX · Room: Deluxe King · Check-out: Jun 14, 12:00 PM<br>Front desk: +65 6831 4700 · WiFi: MarriottGuest / XXXXXX</div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot">📋</div>
+          <div class="timeline-body">
+            <div class="timeline-time">04:00 PM</div>
+            <div class="timeline-title">Pre-read & prep for tomorrow's investor meeting</div>
+            <div class="timeline-detail">Deck shared on Notion: [link] · Key attendees brief included below</div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot">🍽</div>
+          <div class="timeline-body">
+            <div class="timeline-time">07:30 PM — Dinner</div>
+            <div class="timeline-title">Suggested: Odette (fine dining) · 1 St Andrew's Road</div>
+            <div class="timeline-detail">Reservation under: Arjun Mehta, party of 2 · Confirmation: ODT-XXXX</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="doc-section">
+      <div class="section-title">Day 2 — Friday, June 13 (Key Day)</div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot">🤝</div>
+          <div class="timeline-body">
+            <div class="timeline-time">10:00 AM — Investor Meeting</div>
+            <div class="timeline-title">Sequoia Southeast Asia · 10 Collyer Quay, Ocean Financial Centre</div>
+            <div class="timeline-detail">Host: Priya Srinivasan (Partner) · Zoom backup: link in calendar · Duration: 90 mins<br>Grab booked for 09:15 AM from hotel</div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot">🌐</div>
+          <div class="timeline-body">
+            <div class="timeline-time">02:00 PM — Partner Summit</div>
+            <div class="timeline-title">Marina Bay Sands Convention Centre · Hall 4B</div>
+            <div class="timeline-detail">Badge pickup at registration desk (bring passport) · Networking lunch included · Duration: 4 hrs</div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot">📞</div>
+          <div class="timeline-body">
+            <div class="timeline-time">07:00 PM — Team Debrief Call</div>
+            <div class="timeline-title">Zoom with India team (IST 04:30 PM)</div>
+            <div class="timeline-detail">Link: zoom.us/j/XXXXXX · Passcode: XXXX</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="doc-section">
+      <div class="section-title">Day 3 — Saturday, June 14 (Return)</div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot">🏨</div>
+          <div class="timeline-body">
+            <div class="timeline-time">12:00 PM — Hotel Check-out</div>
+            <div class="timeline-title">Marriott Tang Plaza</div>
+            <div class="timeline-detail">Luggage storage available at concierge if needed · Grab to airport booked for 02:00 PM</div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot">✈</div>
+          <div class="timeline-body">
+            <div class="timeline-time">05:05 PM — Departure</div>
+            <div class="timeline-title">Flight: IndiGo 6E 84 · Singapore (SIN) → Mumbai (BOM)</div>
+            <div class="timeline-detail">PNR: 6E-YYYYYY · Seat: 12C · Check-in closes 03:05 PM · Terminal 2, Changi<br>ETA Mumbai: 07:50 PM IST</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="doc-section">
+      <div class="section-title">Important Contacts & Notes</div>
+      <table class="doc-table">
+        <thead><tr><th>Category</th><th>Detail</th><th>Contact / Note</th></tr></thead>
+        <tbody>
+          <tr><td>Hotel (SG)</td><td>Marriott Tang Plaza</td><td>+65 6831 4700</td></tr>
+          <tr><td>Investor Host</td><td>Priya Srinivasan, Sequoia SEA</td><td>priya@sequoiacap.com</td></tr>
+          <tr><td>India EA</td><td>Vaidehi Thorat</td><td>+91 86056 31300 (WhatsApp)</td></tr>
+          <tr><td>Insurance</td><td>HDFC Ergo Travel</td><td>Policy: HE-2025-XXXXX · 1800-XXX-XXXX</td></tr>
+          <tr><td>Currency</td><td>Pre-loaded forex card</td><td>SGD 500 loaded · ICICI Travel Card</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+  <div class="doc-footer">
+    <span>Generated: Jun 10, 2025 · via Make + TripIt automation</span>
+    <span class="stamp">Prepared by Vaidehi Thorat · EA & Office Manager</span>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════
+     DOC 3 — EXECUTIVE BRIEFING
+══════════════════════════════════════════ -->
+<div class="doc-wrapper" id="briefing">
+  <div class="doc-band">
+    <div class="doc-band-left">
+      <h2>Daily Executive Briefing</h2>
+      <p>Auto-generated · Wednesday, May 28, 2025</p>
+    </div>
+    <div>
+      <div class="doc-badge">Morning Brief</div>
+    </div>
+  </div>
+
+  <div class="doc-meta">
+    <div class="meta-item"><span class="meta-label">Prepared for</span><span class="meta-value">Arjun Mehta, Co-Founder</span></div>
+    <div class="meta-item"><span class="meta-label">Delivered at</span><span class="meta-value">07:00 AM</span></div>
+    <div class="meta-item"><span class="meta-label">Meetings Today</span><span class="meta-value">4</span></div>
+    <div class="meta-item"><span class="meta-label">Pending Actions</span><span class="meta-value">3 items</span></div>
+    <div class="meta-item"><span class="meta-label">Priority Flag</span><span class="meta-value"><span class="tag amber">1 Urgent</span></span></div>
+  </div>
+
+  <div class="doc-body">
+
+    <div class="doc-section">
+      <div class="section-title">🔴 Urgent — Needs Your Attention Today</div>
+      <div class="callout">
+        ⚠️ <strong>Investor deck review</strong> — Rohan (Product) needs your sign-off on slides 8–12 before the 3:00 PM call with Sequoia. Deck is in Notion under /decks/sequoia-may2025. Estimated 15 mins to review.
+      </div>
+    </div>
+
+    <div class="doc-section">
+      <div class="section-title">Today's Schedule</div>
+      <table class="doc-table">
+        <thead><tr><th>Time</th><th>Meeting</th><th>With</th><th>Location / Link</th><th>Prep</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><strong>09:30 AM</strong></td>
+            <td>Weekly Ops Sync</td>
+            <td>Ops Team (5 people)</td>
+            <td>Zoom — link in calendar</td>
+            <td><span class="tag green">Ready</span></td>
+          </tr>
+          <tr>
+            <td><strong>11:00 AM</strong></td>
+            <td>1:1 — Head of Marketing</td>
+            <td>Sneha Rao</td>
+            <td>Office — Conf Room B</td>
+            <td><span class="tag green">Ready</span></td>
+          </tr>
+          <tr>
+            <td><strong>03:00 PM</strong></td>
+            <td>Sequoia Investor Call</td>
+            <td>Priya S. (Sequoia)</td>
+            <td>Zoom — link in calendar</td>
+            <td><span class="tag amber">Deck review pending</span></td>
+          </tr>
+          <tr>
+            <td><strong>05:00 PM</strong></td>
+            <td>Team All-Hands</td>
+            <td>Full team (22 people)</td>
+            <td>Office — Main Hall</td>
+            <td><span class="tag green">Ready</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="doc-section">
+      <div class="section-title">Pending Action Items (Carried Over)</div>
+      <div class="action-item">
+        <span class="action-owner">YOU</span>
+        <div class="action-text">
+          <strong>Approve Q2 marketing budget — ₹8.4L proposal</strong>
+          <span>From: Sneha Rao · Submitted: May 26 · Due: Today EOD · Document in Notion: /budgets/q2-marketing</span>
+        </div>
+      </div>
+      <div class="action-item">
+        <span class="action-owner">YOU</span>
+        <div class="action-text">
+          <strong>Sign NDA for new logistics partner (BlueDart)</strong>
+          <span>From: Legal team · DocuSign link sent May 27 · Check inbox, subject: "NDA — BlueDart Partnership"</span>
+        </div>
+      </div>
+      <div class="action-item">
+        <span class="action-owner">YOU</span>
+        <div class="action-text">
+          <strong>Respond to Rahul Sharma (IIM-A hire) re: offer status</strong>
+          <span>From: HR · Candidate waiting since May 25 · Draft reply prepared by Vaidehi — in Drafts folder</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="doc-section">
+      <div class="section-title">Key Updates From Yesterday</div>
+      <div class="check-list">
+        <div class="check-item"><div class="check-box done">✓</div><span>Singapore trip booked — itinerary sent to your inbox (Jun 12–14)</span></div>
+        <div class="check-item"><div class="check-box done">✓</div><span>New hire Pooja Iyer (Design) — onboarding triggered, starts June 2</span></div>
+        <div class="check-item"><div class="check-box done">✓</div><span>Monthly expense digest for May sent to Finance — total: ₹2.14L</span></div>
+        <div class="check-item"><div class="check-box done">✓</div><span>3 customer escalations resolved on X (DMs handled)</span></div>
+      </div>
+    </div>
+
+    <div class="doc-section">
+      <div class="section-title">Tomorrow's Preview</div>
+      <p style="font-size:0.83rem;color:var(--gray);line-height:1.7;">Light day — 2 meetings (10:00 AM product sync + 4:00 PM vendor call). No conflicts. Travel debrief call with Singapore team at 6:00 PM if needed.</p>
+    </div>
+
+  </div>
+  <div class="doc-footer">
+    <span>Auto-generated via Make · Google Calendar · Notion · Fireflies AI</span>
+    <span class="stamp">Prepared by Vaidehi Thorat · EA & Office Manager</span>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════
+     DOC 4 — MINUTES OF MEETING
+══════════════════════════════════════════ -->
+<div class="doc-wrapper" id="mom">
+  <div class="doc-band">
+    <div class="doc-band-left">
+      <h2>Minutes of Meeting</h2>
+      <p>Weekly Leadership Sync · Operations</p>
+    </div>
+    <div>
+      <div class="doc-badge">May 28, 2025</div>
+    </div>
+  </div>
+
+  <div class="doc-meta">
+    <div class="meta-item"><span class="meta-label">Meeting Type</span><span class="meta-value">Weekly Ops Sync</span></div>
+    <div class="meta-item"><span class="meta-label">Date & Time</span><span class="meta-value">Wed, May 28 · 09:30 – 10:45 AM</span></div>
+    <div class="meta-item"><span class="meta-label">Platform</span><span class="meta-value">Zoom (recorded)</span></div>
+    <div class="meta-item"><span class="meta-label">Minutes by</span><span class="meta-value">Vaidehi Thorat (EA)</span></div>
+    <div class="meta-item"><span class="meta-label">Transcript</span><span class="meta-value">Fireflies AI · auto-captured</span></div>
+  </div>
+
+  <div class="doc-body">
+
+    <div class="doc-section">
+      <div class="section-title">Attendees</div>
+      <table class="doc-table">
+        <thead><tr><th>Name</th><th>Role</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td>Arjun Mehta</td><td>Co-Founder & CEO</td><td><span class="tag green">Present</span></td></tr>
+          <tr><td>Sneha Rao</td><td>Head of Marketing</td><td><span class="tag green">Present</span></td></tr>
+          <tr><td>Rohan Verma</td><td>Head of Product</td><td><span class="tag green">Present</span></td></tr>
+          <tr><td>Kiran Desai</td><td>Head of Operations</td><td><span class="tag green">Present</span></td></tr>
+          <tr><td>Priya Nair</td><td>Finance Lead</td><td><span class="tag amber">Joined late (09:50)</span></td></tr>
+          <tr><td>Vaidehi Thorat</td><td>EA / Note-taker</td><td><span class="tag green">Present</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="doc-section">
+      <div class="section-title">Agenda Items Discussed</div>
+      <table class="doc-table">
+        <thead><tr><th>#</th><th>Topic</th><th>Discussion Summary</th><th>Decision / Outcome</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td><strong>Q2 Marketing Budget</strong></td>
+            <td>Sneha presented ₹8.4L proposal. Focus on Meta ads (60%), influencer (25%), events (15%). Arjun flagged events allocation as high.</td>
+            <td><span class="tag amber">Pending approval</span> — Arjun to review and revert by EOD today</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td><strong>Sequoia Deck — Status</strong></td>
+            <td>Rohan confirmed slides 1–7 finalised. Slides 8–12 (financials) need co-founder sign-off. Call is at 3:00 PM today.</td>
+            <td><span class="tag red">Urgent</span> — Arjun to review slides 8–12 before 2:00 PM</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td><strong>NDR Resolution Rate</strong></td>
+            <td>Kiran reported NDR rate at 4.2% (down from 6.1% last month). Bluedart delays flagged as key issue. NDA signing will enable priority lane SLA.</td>
+            <td><span class="tag green">Resolved</span> — NDA to be signed today, SLA starts June 1</td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td><strong>New Hire — Design Role</strong></td>
+            <td>Pooja Iyer (Senior Designer) offer accepted. Start date June 2. Onboarding workflow triggered. Laptop setup pending IT confirmation.</td>
+            <td><span class="tag green">On track</span> — IT to confirm setup by May 30</td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td><strong>Travel Policy Update</strong></td>
+            <td>Vaidehi shared updated v2.1 policy. Key changes: new traveldesk@company.com email, auto-forward to VA + finance. Effective June 1.</td>
+            <td><span class="tag green">Approved</span> — Policy to be circulated to all staff today</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="doc-section">
+      <div class="section-title">Action Items</div>
+      <div class="action-item">
+        <span class="action-owner">Arjun</span>
+        <div class="action-text">
+          <strong>Approve Q2 marketing budget (₹8.4L proposal)</strong>
+          <span>Due: Today EOD · Notify Sneha via Slack once done</span>
+        </div>
+      </div>
+      <div class="action-item">
+        <span class="action-owner">Arjun</span>
+        <div class="action-text">
+          <strong>Review & sign-off Sequoia deck slides 8–12</strong>
+          <span>Due: Today 2:00 PM · Deck in Notion: /decks/sequoia-may2025</span>
+        </div>
+      </div>
+      <div class="action-item">
+        <span class="action-owner">Arjun</span>
+        <div class="action-text">
+          <strong>Sign BlueDart NDA via DocuSign</strong>
+          <span>Due: Today EOD · Email subject: "NDA — BlueDart Partnership"</span>
+        </div>
+      </div>
+      <div class="action-item">
+        <span class="action-owner">IT Team</span>
+        <div class="action-text">
+          <strong>Confirm Pooja Iyer laptop setup</strong>
+          <span>Due: May 30 · Onboarding checklist in Trello: /onboarding/pooja-iyer</span>
+        </div>
+      </div>
+      <div class="action-item">
+        <span class="action-owner">Vaidehi</span>
+        <div class="action-text">
+          <strong>Circulate updated Travel Policy v2.1 to all staff</strong>
+          <span>Due: Today EOD · Include traveldesk email details and effective date</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="doc-section">
+      <div class="section-title">Next Meeting</div>
+      <div class="info-grid">
+        <div class="info-card"><div class="info-card-label">Date & Time</div><div class="info-card-value">Wednesday, June 4 · 09:30 AM</div></div>
+        <div class="info-card"><div class="info-card-label">Platform</div><div class="info-card-value">Zoom (link in calendar)</div></div>
+        <div class="info-card"><div class="info-card-label">Standing Agenda</div><div class="info-card-value">Action item review, Q2 progress, ops update</div></div>
+        <div class="info-card"><div class="info-card-label">Pre-read due</div><div class="info-card-value">June 3 · 5:00 PM (submit to Vaidehi)</div></div>
+      </div>
+    </div>
+
+  </div>
+  <div class="doc-footer">
+    <span>Captured via Fireflies AI · Compiled & formatted by Vaidehi Thorat</span>
+    <span class="stamp">Distributed: May 28, 2025 · 11:30 AM</span>
+  </div>
+</div>
+
+</body>
+</html>
